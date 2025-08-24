@@ -1,0 +1,3 @@
+python-dotenv
+pandas==2.3.2
+openai==1.101.0
